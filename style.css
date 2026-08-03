@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#dce3e8,#dbd8df);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px;
+}
+
+/* Main Resume Card */
+.container{
+    width:950px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* Header */
+.header{
+    background:linear-gradient(135deg,#0e085b);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.header h1{
+    font-size:42px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+/* Role */
+.role h3{
+    display:inline-block;
+    color:#f2f1f7;
+    padding:12px 30px;
+    border-radius:30px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Resume Layout */
+.content{
+    display:flex;
+}
+
+/* Left Sidebar */
+.left{
+    width:30%;
+    background:#0e085b;
+    color:white;
+    padding:30px;
+}
+
+.left h2{
+    color:white;
+    font-size:24px;
+    border-bottom:2px solid white;
+    padding-bottom:8px;
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+.left p{
+    margin-bottom:12px;
+    line-height:1.7;
+    font-size:16px;
+}
+
+.left a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.left a:hover{
+    text-decoration:underline;
+}
+
+/* Right Content */
+.right{
+    width:70%;
+    padding:35px;
+}
+
+.right h2{
+    color:#4a6cf7;
+    font-size:26px;
+    border-bottom:2px solid #4a6cf7;
+    padding-bottom:8px;
+    margin-top:20px;
+    margin-bottom:15px;
+}
+
+.right p{
+    color:#333;
+    line-height:1.8;
+    font-size:17px;
+    text-align:justify;
+}
+
+.right ul{
+    margin-left:20px;
+    line-height:1.8;
+    color:#333;
+    font-size:17px;
+}
+
+/* Hover Effect */
+.container:hover{
+    transform:scale(1.01);
+    transition:0.3s;
+}
